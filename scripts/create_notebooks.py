@@ -49,7 +49,7 @@ NOTEBOOKS: dict[str, list[dict]] = {
         _code(
             "from google.colab import drive\n"
             "drive.mount('/content/drive')\n"
-            "!git clone https://github.com/ErenAta16/MicroLM.git $REPO || true\n"
+            "!git clone https://github.com/ErenAta16/hollow-chains.git $REPO || true\n"
             "%cd $REPO\n"
             "!pip install -q -e '.[gpu]'"
         ),

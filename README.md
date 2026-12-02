@@ -94,8 +94,8 @@ compute-metrics --records path/to/generations.jsonl --config configs/metrics.yam
 
 ## Citation
 
-See `CITATION.cff`. Cite the paper title when available; author metadata
-will be updated upon de-anonymization.
+Eren Ata (Manisa Celal Bayar University; Anadolu University),
+ORCID 0009-0000-9595-1498. See `CITATION.cff`.
 
 ## Development
 
