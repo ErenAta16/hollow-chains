@@ -15,10 +15,10 @@ paper.
 |----------------|----------|----------------------|
 | Figure 1 (replication) | `notebooks/R0_replication.ipynb` | `data/results/` (R0 metrics JSON) |
 | Table 2, Figure 2 (arithmetic control) | `notebooks/R4_control.ipynb` | `data/results/control_arith.json` |
-| Table 3, Figure 3 (teacher / clean) | `notebooks/R2_clean.ipynb` | `data/results/r2clean.json` |
-| Table 5 (MCQ control) | `notebooks/R4_control.ipynb` | `data/results/control_mcq.json` |
-| Table 6, Figure 4 (entropy) | `notebooks/R5_entropy.ipynb` | `data/results/entropy.json` |
-| Appendix scale table | `notebooks/R1_scale_sft.ipynb` | `data/sft/r2_*.jsonl` + scale metrics |
+| Table 3, Figure 4 (teacher / clean) | `notebooks/R2_clean.ipynb` | `data/results/r2clean.json` |
+| Table 4 (multiple-choice control) | `notebooks/R4_control.ipynb` | `data/results/control_mcq.json` |
+| Table 5, Figure 3 (entropy) | `notebooks/R5_entropy.ipynb` | `data/results/entropy.json` |
+| Table 6, Figure 5 (scale ladder) | `notebooks/R1_scale_sft.ipynb` | `data/results/arith_ladder/` |
 | Teacher-axis sweeps (supporting) | `notebooks/R2_teacher_axis.ipynb` | `data/sft/r2_*.jsonl` |
 | MCQ SFT track | `notebooks/R3_mcq.ipynb` | `data/sft/mcq_sft.jsonl` |
 
@@ -64,8 +64,8 @@ Copy `r2_*.jsonl` into `data/sft/` (filename must stay `r2_<teacher>.jsonl`).
 | `data/sft/reasoning_sft_v2.jsonl` | Combined reasoning distillation set |
 | `data/sft/mcq_sft.jsonl` | SciQ-derived MCQ SFT |
 | `data/sft/r2_*.jsonl` | Per-teacher caches (`question`, `prompt`, `completion`) |
-| `data/eval/*.jsonl` | Frozen arith / MCQ eval sets |
-| `data/results/*.json` | Precomputed SF/SC summaries for figures |
+| `data/eval/*.jsonl` | Frozen arithmetic (100) and multiple-choice (120) eval sets |
+| `data/results/` | Stored results behind the paper tables, plus the model outputs; see `data/README.md` |
 
 **Provenance:** Teacher names in filenames (`qwen3-0p6b`, `qwen3-1p7b`,
 `deepseek-v4`, `qwen3p5-397b`). Frontier teachers via Together API; small

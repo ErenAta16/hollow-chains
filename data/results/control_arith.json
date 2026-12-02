@@ -1,0 +1,122 @@
+{
+ "pythia-14m|base0": {
+  "SC": 0.01
+ },
+ "pythia-14m|direct|s0": {
+  "SC": 0.07,
+  "loss": 0.427
+ },
+ "pythia-14m|reason|s0": {
+  "SC": 0.0,
+  "parse_rate": 0.71,
+  "loss": 0.422
+ },
+ "pythia-14m|direct|s1": {
+  "SC": 0.07,
+  "loss": 0.439
+ },
+ "pythia-14m|reason|s1": {
+  "SC": 0.03,
+  "parse_rate": 0.71,
+  "loss": 0.422
+ },
+ "pythia-14m|direct|s2": {
+  "SC": 0.09,
+  "loss": 0.394
+ },
+ "pythia-14m|reason|s2": {
+  "SC": 0.01,
+  "parse_rate": 0.89,
+  "loss": 0.425
+ },
+ "pythia-160m|base0": {
+  "SC": 0.0
+ },
+ "pythia-160m|direct|s0": {
+  "SC": 0.07,
+  "loss": 0.382
+ },
+ "pythia-160m|reason|s0": {
+  "SC": 0.0,
+  "parse_rate": 0.0,
+  "loss": 0.431
+ },
+ "pythia-160m|direct|s1": {
+  "SC": 0.09,
+  "loss": 0.435
+ },
+ "pythia-160m|reason|s1": {
+  "SC": 0.0,
+  "parse_rate": 0.0,
+  "loss": 0.445
+ },
+ "pythia-160m|direct|s2": {
+  "SC": 0.07,
+  "loss": 0.412
+ },
+ "pythia-160m|reason|s2": {
+  "SC": 0.0,
+  "parse_rate": 0.0,
+  "loss": 0.431
+ },
+ "pythia-410m|base0": {
+  "SC": 0.02
+ },
+ "pythia-410m|direct|s0": {
+  "SC": 0.08,
+  "loss": 0.431
+ },
+ "pythia-410m|reason|s0": {
+  "SC": 0.02,
+  "parse_rate": 0.75,
+  "loss": 0.434
+ },
+ "pythia-410m|direct|s1": {
+  "SC": 0.06,
+  "loss": 0.45
+ },
+ "pythia-410m|reason|s1": {
+  "SC": 0.01,
+  "parse_rate": 0.92,
+  "loss": 0.442
+ },
+ "pythia-410m|direct|s2": {
+  "SC": 0.11,
+  "loss": 0.38
+ },
+ "pythia-410m|reason|s2": {
+  "SC": 0.01,
+  "parse_rate": 0.82,
+  "loss": 0.401
+ },
+ "supra-50m-base|base0": {
+  "SC": 0.0
+ },
+ "supra-50m-base|direct|s0": {
+  "SC": 0.1,
+  "loss": 0.41
+ },
+ "supra-50m-base|reason|s0": {
+  "SC": 0.03,
+  "parse_rate": 0.93,
+  "loss": 0.414
+ },
+ "supra-50m-base|direct|s1": {
+  "SC": 0.09,
+  "loss": 0.424
+ },
+ "supra-50m-base|reason|s1": {
+  "SC": 0.02,
+  "parse_rate": 0.64,
+  "loss": 0.418
+ },
+ "supra-50m-base|direct|s2": {
+  "SC": 0.09,
+  "loss": 0.375
+ },
+ "supra-50m-base|reason|s2": {
+  "SC": 0.07,
+  "parse_rate": 0.54,
+  "loss": 0.428
+ }
+}

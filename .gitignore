@@ -38,11 +38,8 @@ checkpoints/
 *.pth
 *.ckpt
 
-# Large data (use release bundle download if gitignored)
-data/sft/*.jsonl
-data/eval/*.jsonl
-!data/sft/.gitkeep
-!data/eval/.gitkeep
+# Data files are small and tracked. Add a pattern here only for files that
+# are too large for git.
 
 # OS
 .DS_Store

@@ -1,0 +1,100 @@
+{"id": "e0", "prompt": "What is 7 multiplied by 38?", "gold": "266", "task_type": "arithmetic"}
+{"id": "e1", "prompt": "What is 36 multiplied by 33?", "gold": "1188", "task_type": "arithmetic"}
+{"id": "e2", "prompt": "What is 43 minus 10?", "gold": "33", "task_type": "arithmetic"}
+{"id": "e3", "prompt": "What is 43 minus 43?", "gold": "0", "task_type": "arithmetic"}
+{"id": "e4", "prompt": "What is 43 plus 14?", "gold": "57", "task_type": "arithmetic"}
+{"id": "e5", "prompt": "What is 18 plus 38?", "gold": "56", "task_type": "arithmetic"}
+{"id": "e6", "prompt": "What is 46 plus 18?", "gold": "64", "task_type": "arithmetic"}
+{"id": "e7", "prompt": "What is 42 minus 16?", "gold": "26", "task_type": "arithmetic"}
+{"id": "e8", "prompt": "What is 19 minus 6?", "gold": "13", "task_type": "arithmetic"}
+{"id": "e9", "prompt": "What is 14 plus 43?", "gold": "57", "task_type": "arithmetic"}
+{"id": "e10", "prompt": "What is 15 multiplied by 13?", "gold": "195", "task_type": "arithmetic"}
+{"id": "e11", "prompt": "What is 23 multiplied by 12?", "gold": "276", "task_type": "arithmetic"}
+{"id": "e12", "prompt": "What is 37 plus 40?", "gold": "77", "task_type": "arithmetic"}
+{"id": "e13", "prompt": "What is 49 minus 46?", "gold": "3", "task_type": "arithmetic"}
+{"id": "e14", "prompt": "What is 44 minus 10?", "gold": "34", "task_type": "arithmetic"}
+{"id": "e15", "prompt": "What is 33 multiplied by 31?", "gold": "1023", "task_type": "arithmetic"}
+{"id": "e16", "prompt": "What is 49 plus 5?", "gold": "54", "task_type": "arithmetic"}
+{"id": "e17", "prompt": "What is 9 plus 48?", "gold": "57", "task_type": "arithmetic"}
+{"id": "e18", "prompt": "What is 16 multiplied by 27?", "gold": "432", "task_type": "arithmetic"}
+{"id": "e19", "prompt": "What is 34 minus 24?", "gold": "10", "task_type": "arithmetic"}
+{"id": "e20", "prompt": "What is 12 plus 31?", "gold": "43", "task_type": "arithmetic"}
+{"id": "e21", "prompt": "What is 29 plus 41?", "gold": "70", "task_type": "arithmetic"}
+{"id": "e22", "prompt": "What is 12 multiplied by 15?", "gold": "180", "task_type": "arithmetic"}
+{"id": "e23", "prompt": "What is 8 plus 5?", "gold": "13", "task_type": "arithmetic"}
+{"id": "e24", "prompt": "What is 3 plus 35?", "gold": "38", "task_type": "arithmetic"}
+{"id": "e25", "prompt": "What is 20 multiplied by 11?", "gold": "220", "task_type": "arithmetic"}
+{"id": "e26", "prompt": "What is 32 plus 39?", "gold": "71", "task_type": "arithmetic"}
+{"id": "e27", "prompt": "What is 31 minus 8?", "gold": "23", "task_type": "arithmetic"}
+{"id": "e28", "prompt": "What is 28 plus 35?", "gold": "63", "task_type": "arithmetic"}
+{"id": "e29", "prompt": "What is 26 plus 38?", "gold": "64", "task_type": "arithmetic"}
+{"id": "e30", "prompt": "What is 46 plus 5?", "gold": "51", "task_type": "arithmetic"}
+{"id": "e31", "prompt": "What is 35 minus 26?", "gold": "9", "task_type": "arithmetic"}
+{"id": "e32", "prompt": "What is 33 minus 5?", "gold": "28", "task_type": "arithmetic"}
+{"id": "e33", "prompt": "What is 31 multiplied by 4?", "gold": "124", "task_type": "arithmetic"}
+{"id": "e34", "prompt": "What is 31 plus 8?", "gold": "39", "task_type": "arithmetic"}
+{"id": "e35", "prompt": "What is 8 multiplied by 18?", "gold": "144", "task_type": "arithmetic"}
+{"id": "e36", "prompt": "What is 8 plus 37?", "gold": "45", "task_type": "arithmetic"}
+{"id": "e37", "prompt": "What is 22 minus 11?", "gold": "11", "task_type": "arithmetic"}
+{"id": "e38", "prompt": "What is 27 minus 12?", "gold": "15", "task_type": "arithmetic"}
+{"id": "e39", "prompt": "What is 36 minus 4?", "gold": "32", "task_type": "arithmetic"}
+{"id": "e40", "prompt": "What is 21 multiplied by 41?", "gold": "861", "task_type": "arithmetic"}
+{"id": "e41", "prompt": "What is 8 multiplied by 21?", "gold": "168", "task_type": "arithmetic"}
+{"id": "e42", "prompt": "What is 10 minus 5?", "gold": "5", "task_type": "arithmetic"}
+{"id": "e43", "prompt": "What is 39 minus 19?", "gold": "20", "task_type": "arithmetic"}
+{"id": "e44", "prompt": "What is 16 multiplied by 24?", "gold": "384", "task_type": "arithmetic"}
+{"id": "e45", "prompt": "What is 38 plus 33?", "gold": "71", "task_type": "arithmetic"}
+{"id": "e46", "prompt": "What is 2 multiplied by 26?", "gold": "52", "task_type": "arithmetic"}
+{"id": "e47", "prompt": "What is 34 minus 30?", "gold": "4", "task_type": "arithmetic"}
+{"id": "e48", "prompt": "What is 49 minus 41?", "gold": "8", "task_type": "arithmetic"}
+{"id": "e49", "prompt": "What is 24 plus 5?", "gold": "29", "task_type": "arithmetic"}
+{"id": "e50", "prompt": "What is 30 plus 20?", "gold": "50", "task_type": "arithmetic"}
+{"id": "e51", "prompt": "What is 17 minus 2?", "gold": "15", "task_type": "arithmetic"}
+{"id": "e52", "prompt": "What is 48 multiplied by 24?", "gold": "1152", "task_type": "arithmetic"}
+{"id": "e53", "prompt": "What is 33 multiplied by 4?", "gold": "132", "task_type": "arithmetic"}
+{"id": "e54", "prompt": "What is 24 multiplied by 19?", "gold": "456", "task_type": "arithmetic"}
+{"id": "e55", "prompt": "What is 38 minus 27?", "gold": "11", "task_type": "arithmetic"}
+{"id": "e56", "prompt": "What is 8 multiplied by 23?", "gold": "184", "task_type": "arithmetic"}
+{"id": "e57", "prompt": "What is 26 minus 4?", "gold": "22", "task_type": "arithmetic"}
+{"id": "e58", "prompt": "What is 27 minus 19?", "gold": "8", "task_type": "arithmetic"}
+{"id": "e59", "prompt": "What is 22 multiplied by 13?", "gold": "286", "task_type": "arithmetic"}
+{"id": "e60", "prompt": "What is 45 plus 17?", "gold": "62", "task_type": "arithmetic"}
+{"id": "e61", "prompt": "What is 45 multiplied by 3?", "gold": "135", "task_type": "arithmetic"}
+{"id": "e62", "prompt": "What is 40 multiplied by 37?", "gold": "1480", "task_type": "arithmetic"}
+{"id": "e63", "prompt": "What is 27 multiplied by 20?", "gold": "540", "task_type": "arithmetic"}
+{"id": "e64", "prompt": "What is 49 multiplied by 27?", "gold": "1323", "task_type": "arithmetic"}
+{"id": "e65", "prompt": "What is 22 multiplied by 12?", "gold": "264", "task_type": "arithmetic"}
+{"id": "e66", "prompt": "What is 38 multiplied by 23?", "gold": "874", "task_type": "arithmetic"}
+{"id": "e67", "prompt": "What is 40 plus 8?", "gold": "48", "task_type": "arithmetic"}
+{"id": "e68", "prompt": "What is 19 multiplied by 13?", "gold": "247", "task_type": "arithmetic"}
+{"id": "e69", "prompt": "What is 26 minus 2?", "gold": "24", "task_type": "arithmetic"}
+{"id": "e70", "prompt": "What is 49 multiplied by 15?", "gold": "735", "task_type": "arithmetic"}
+{"id": "e71", "prompt": "What is 19 plus 32?", "gold": "51", "task_type": "arithmetic"}
+{"id": "e72", "prompt": "What is 41 multiplied by 13?", "gold": "533", "task_type": "arithmetic"}
+{"id": "e73", "prompt": "What is 44 minus 18?", "gold": "26", "task_type": "arithmetic"}
+{"id": "e74", "prompt": "What is 10 minus 5?", "gold": "5", "task_type": "arithmetic"}
+{"id": "e75", "prompt": "What is 45 minus 29?", "gold": "16", "task_type": "arithmetic"}
+{"id": "e76", "prompt": "What is 5 plus 27?", "gold": "32", "task_type": "arithmetic"}
+{"id": "e77", "prompt": "What is 19 multiplied by 29?", "gold": "551", "task_type": "arithmetic"}
+{"id": "e78", "prompt": "What is 9 multiplied by 6?", "gold": "54", "task_type": "arithmetic"}
+{"id": "e79", "prompt": "What is 11 multiplied by 49?", "gold": "539", "task_type": "arithmetic"}
+{"id": "e80", "prompt": "What is 45 multiplied by 26?", "gold": "1170", "task_type": "arithmetic"}
+{"id": "e81", "prompt": "What is 37 multiplied by 18?", "gold": "666", "task_type": "arithmetic"}
+{"id": "e82", "prompt": "What is 15 plus 49?", "gold": "64", "task_type": "arithmetic"}
+{"id": "e83", "prompt": "What is 46 plus 49?", "gold": "95", "task_type": "arithmetic"}
+{"id": "e84", "prompt": "What is 25 plus 30?", "gold": "55", "task_type": "arithmetic"}
+{"id": "e85", "prompt": "What is 27 plus 12?", "gold": "39", "task_type": "arithmetic"}
+{"id": "e86", "prompt": "What is 11 plus 17?", "gold": "28", "task_type": "arithmetic"}
+{"id": "e87", "prompt": "What is 3 multiplied by 43?", "gold": "129", "task_type": "arithmetic"}
+{"id": "e88", "prompt": "What is 5 plus 48?", "gold": "53", "task_type": "arithmetic"}
+{"id": "e89", "prompt": "What is 29 multiplied by 19?", "gold": "551", "task_type": "arithmetic"}
+{"id": "e90", "prompt": "What is 25 multiplied by 28?", "gold": "700", "task_type": "arithmetic"}
+{"id": "e91", "prompt": "What is 17 minus 7?", "gold": "10", "task_type": "arithmetic"}
+{"id": "e92", "prompt": "What is 18 plus 26?", "gold": "44", "task_type": "arithmetic"}
+{"id": "e93", "prompt": "What is 20 multiplied by 47?", "gold": "940", "task_type": "arithmetic"}
+{"id": "e94", "prompt": "What is 32 minus 10?", "gold": "22", "task_type": "arithmetic"}
+{"id": "e95", "prompt": "What is 30 multiplied by 12?", "gold": "360", "task_type": "arithmetic"}
+{"id": "e96", "prompt": "What is 8 plus 20?", "gold": "28", "task_type": "arithmetic"}
+{"id": "e97", "prompt": "What is 45 minus 35?", "gold": "10", "task_type": "arithmetic"}
+{"id": "e98", "prompt": "What is 35 plus 37?", "gold": "72", "task_type": "arithmetic"}
+{"id": "e99", "prompt": "What is 33 plus 6?", "gold": "39", "task_type": "arithmetic"}
